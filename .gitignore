@@ -1,0 +1,22 @@
+# Ignore Visual Studio temporary files, build results, and more
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build results
+bin/
+obj/
+Debug/
+Release/
+x64/
+x86/
+*.log
+
+# Visual Studio Code
+.vscode/
+
+# Other temporary files
+*.tmp
+*.cache
